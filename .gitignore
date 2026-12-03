@@ -131,3 +131,7 @@ __pycache__/
 # Downloaded model binaries
 backend/models/*.task
 
+# Local datasets
+dataset/dataset/
+
+
